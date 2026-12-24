@@ -44,7 +44,7 @@ Web 应用与内网攻防。研究常见漏洞的成因、利用链与修复方�
 
 ### 03 · System Programming & Low-level Development
 
-系统编程与底层开发。深入操作系统接口、网络协议栈、容器与虚拟化等底层实现，用 C、Rust、Go 等语言把安全理解做成可运行的工具与系统。
+系统编程与底层开发。深入操作系统接口、网络协议栈、容器与虚拟化等底层实现，用 C、Rust 等系统级语言把安全理解做成可运行的工具与系统。
 
 ### 04 · IoT & Hardware Security
 
@@ -70,7 +70,7 @@ Web 应用与内网攻防。研究常见漏洞的成因、利用链与修复方�
 
 <sub>题库源码 · Web / Reverse / Pwn / Crypto / Misc / AI Security</sub>
 
-与实验室公开的《平院网安 CTF 入门学习手册》配套的出题库，按手册章节组织为 Web 安全、逆向工程、二进制安全、密码学、Misc 与 AI 安全六个方向。题目难度递进，包含题目源码与容器配置，供新生在学完对应章节后动手练习。
+与实验室公开的《平院网安 CTF 入门学习手册》配套的出题库，按手册章节组织为 Web 安全、逆向工程、二进制安全、密码学、Misc 与 AI 安全六个方向。题目难度递进，包含出题源码，供新生在学完对应章节后动手练习。
 
 ### [PDSU-SLsec.github.io](https://github.com/PDSU-SLsec/PDSU-SLsec.github.io)
 
@@ -78,7 +78,7 @@ Web 应用与内网攻防。研究常见漏洞的成因、利用链与修复方�
 
 实验室官方站点与技术知识库的源码，线上地址为 [slsec.top](https://slsec.top/)。内容覆盖 CTF 入门手册、Writeup 与出题笔记、技术沙龙资料、技术文章、Wiki 速查与运维记录；推送至 `main` 后由 GitHub Actions 自动构建并发布。
 
-<sub>更多公开仓库：[slsec-recruit-2026](https://github.com/PDSU-SLsec/slsec-recruit-2026)（2026 招新宣讲演示文稿，纯静态 HTML，AGPL-3.0） · [slsec-recruit-video](https://github.com/PDSU-SLsec/slsec-recruit-video)（2026 招新宣传片生成源码，Remotion + React + TypeScript，画面、配乐与二维码均由代码生成，AGPL-3.0）</sub>
+<sub>更多公开仓库：[slsec-recruit-2026](https://github.com/PDSU-SLsec/slsec-recruit-2026)（2026 招新宣讲演示文稿，纯静态 HTML，AGPL-3.0） · [slsec-recruit-video](https://github.com/PDSU-SLsec/slsec-recruit-video)（2026 招新宣传片生成源码，Remotion + React + TypeScript，AGPL-3.0）</sub>
 
 <sub><b>04 — MEMBERS & KNOWLEDGE</b></sub>
 
@@ -111,7 +111,7 @@ SLsec 的积累来自每一届成员的记录与分享。我们鼓励每位成�
 - [CTF 入门手册](https://slsec.top/ctf/) —— 从学习方法、通用基础到六大方向与工具清单的零基础教程。
 - [Writeup 与出题笔记](https://slsec.top/ctf/writeup/) —— 赛题解析、内部训练题解与出题过程记录。
 - [Wiki 速查](https://slsec.top/wiki/ctf/) —— Web、Reverse、Pwn、Crypto、Misc 等方向的速查卡片。
-- [技术文章](https://slsec.top/articles/) 与 [沙龙资料](https://slsec.top/salon/) —— 开发记录、排障笔记、分享材料与复盘。
+- [技术文章](https://slsec.top/articles/) 与 [沙龙资料](https://slsec.top/salon/) —— 开发随记、经验总结、分享材料与复盘。
 - [参与贡献](https://slsec.top/contribute/) —— 如何向知识库提交内容、勘误与改进。
 
 <sub><b>05 — JOIN US</b></sub>
