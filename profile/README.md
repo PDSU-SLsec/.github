@@ -86,20 +86,20 @@ Web 应用与内网攻防。研究常见漏洞的成因、利用链与修复方�
 
 SLsec 的积累来自每一届成员的记录与分享。我们鼓励每位成员建立自己的技术博客，持续记录学习过程、实验记录、漏洞分析、技术研究与项目成果。写下来，是把模糊的直觉变成可检验知识的第一步；公开出来，则让个人的学习汇入集体的知识体系。
 
-### 成员博客索引
+### Members
 
-以下为实验室成员公开的个人技术博客，与[成员博客 · 友链](https://slsec.top/friends/)保持同步；索引只列 GitHub ID 与博客地址。
+以下为实验室成员及其公开的个人技术博客，与[成员博客 · 友链](https://slsec.top/friends/)保持同步。
 
-| 成员 ID | 博客 |
-| :--- | :--- |
-| [kanaD3-Chan](https://github.com/kanaD3-Chan) | [kanade-chan.top](https://kanade-chan.top/) |
-| [1uoshu](https://github.com/1uoshu) | [1uoshu.github.io](https://1uoshu.github.io/) |
-| [zep4yrs](https://github.com/zep4yrs) | [work.feng-qiao.top](https://work.feng-qiao.top/) |
+| 成员 | 博客 |
+| :---: | :--- |
+| <a href="https://kanade-chan.top/"><img src="https://github.com/kanaD3-Chan.png?size=160" width="96" height="96" alt="kanaD3-Chan"></a><br>**[kanaD3-Chan](https://github.com/kanaD3-Chan)** | [kanade-chan.top](https://kanade-chan.top/) |
+| <a href="https://1uoshu.github.io/"><img src="https://github.com/1uoshu.png?size=160" width="96" height="96" alt="1uoshu"></a><br>**[1uoshu](https://github.com/1uoshu)** | [1uoshu.github.io](https://1uoshu.github.io/) |
+| <a href="https://work.feng-qiao.top/"><img src="https://github.com/zep4yrs.png?size=160" width="96" height="96" alt="zep4yrs"></a><br>**[zep4yrs](https://github.com/zep4yrs)** | [work.feng-qiao.top](https://work.feng-qiao.top/) |
 
 <!--
 维护者备注（渲染时不可见）：
-- 成员博客索引以 https://slsec.top/friends/ 为准，只列 GitHub ID 与博客地址，不写真实姓名、年级或研究方向。
-- 新增或移除条目时，请先取得成员本人确认，并同步更新实验室站点的友链页面。
+- Members 区以 https://slsec.top/friends/ 为准，只列头像、GitHub ID 与博客地址，不写真实姓名、年级或研究方向。
+- 头像使用 GitHub 公开头像地址 https://github.com/<ID>.png?size=160；新增或移除条目时，请先取得成员本人确认，并同步更新实验室站点的友链页面。
 - 头图由 profile/assets/source/build-masthead.mjs 生成；修改文案或配色后运行
   `node profile/assets/source/build-masthead.mjs` 重新生成两张 SVG。
 -->
