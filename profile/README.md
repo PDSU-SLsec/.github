@@ -88,44 +88,24 @@ SLsec 的积累来自每一届成员的记录与分享。我们鼓励每位成�
 
 ### Members
 
-以下为 SLsec 实验室当前成员。头像与 ID 均链接至各自的 GitHub 主页；标注博客的成员同时列出其个人技术博客（来自[成员博客 · 友链](https://slsec.top/friends/)）。
+以下为 SLsec 实验室当前成员。头像与 ID 均链接至各自的 GitHub 主页；博客链接来自[成员博客 · 友链](https://slsec.top/friends/)。
 
-<table width="100%">
-<tr>
-<td align="center" width="50%"><a href="https://github.com/1uoshu"><img src="https://github.com/1uoshu.png?size=160" width="72" height="72" alt="1uoshu"></a><br><strong><a href="https://github.com/1uoshu">1uoshu</a></strong><br><sub><a href="https://1uoshu.github.io/">1uoshu.github.io</a></sub></td>
-<td align="center" width="50%"><a href="https://github.com/732521151"><img src="https://github.com/732521151.png?size=160" width="72" height="72" alt="732521151"></a><br><strong><a href="https://github.com/732521151">732521151</a></strong></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/badDing137891"><img src="https://github.com/badDing137891.png?size=160" width="72" height="72" alt="badDing137891"></a><br><strong><a href="https://github.com/badDing137891">badDing137891</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/better-learn-2026"><img src="https://github.com/better-learn-2026.png?size=160" width="72" height="72" alt="better-learn-2026"></a><br><strong><a href="https://github.com/better-learn-2026">better-learn-2026</a></strong></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/eleven97592"><img src="https://github.com/eleven97592.png?size=160" width="72" height="72" alt="eleven97592"></a><br><strong><a href="https://github.com/eleven97592">eleven97592</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/kanaD3-Chan"><img src="https://github.com/kanaD3-Chan.png?size=160" width="72" height="72" alt="kanaD3-Chan"></a><br><strong><a href="https://github.com/kanaD3-Chan">kanaD3-Chan</a></strong><br><sub><a href="https://kanade-chan.top/">kanade-chan.top</a></sub></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/keyao1"><img src="https://github.com/keyao1.png?size=160" width="72" height="72" alt="keyao1"></a><br><strong><a href="https://github.com/keyao1">keyao1</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/ksjq"><img src="https://github.com/ksjq.png?size=160" width="72" height="72" alt="ksjq"></a><br><strong><a href="https://github.com/ksjq">ksjq</a></strong></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/MaoNing1123"><img src="https://github.com/MaoNing1123.png?size=160" width="72" height="72" alt="MaoNing1123"></a><br><strong><a href="https://github.com/MaoNing1123">MaoNing1123</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/miku06w"><img src="https://github.com/miku06w.png?size=160" width="72" height="72" alt="miku06w"></a><br><strong><a href="https://github.com/miku06w">miku06w</a></strong></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/Rey-oii1224"><img src="https://github.com/Rey-oii1224.png?size=160" width="72" height="72" alt="Rey-oii1224"></a><br><strong><a href="https://github.com/Rey-oii1224">Rey-oii1224</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/shuang-du"><img src="https://github.com/shuang-du.png?size=160" width="72" height="72" alt="shuang-du"></a><br><strong><a href="https://github.com/shuang-du">shuang-du</a></strong></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/taodongyu"><img src="https://github.com/taodongyu.png?size=160" width="72" height="72" alt="taodongyu"></a><br><strong><a href="https://github.com/taodongyu">taodongyu</a></strong></td>
-<td align="center" width="50%"><a href="https://github.com/wave-sky71"><img src="https://github.com/wave-sky71.png?size=160" width="72" height="72" alt="wave-sky71"></a><br><strong><a href="https://github.com/wave-sky71">wave-sky71</a></strong></td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/1uoshu" title="1uoshu"><img src="https://github.com/1uoshu.png?size=160" width="88" height="88" alt="1uoshu"></a> &nbsp;<a href="https://github.com/732521151" title="732521151"><img src="https://github.com/732521151.png?size=160" width="88" height="88" alt="732521151"></a> &nbsp;<a href="https://github.com/badDing137891" title="badDing137891"><img src="https://github.com/badDing137891.png?size=160" width="88" height="88" alt="badDing137891"></a> &nbsp;<a href="https://github.com/better-learn-2026" title="better-learn-2026"><img src="https://github.com/better-learn-2026.png?size=160" width="88" height="88" alt="better-learn-2026"></a> &nbsp;<a href="https://github.com/eleven97592" title="eleven97592"><img src="https://github.com/eleven97592.png?size=160" width="88" height="88" alt="eleven97592"></a> &nbsp;<a href="https://github.com/kanaD3-Chan" title="kanaD3-Chan"><img src="https://github.com/kanaD3-Chan.png?size=160" width="88" height="88" alt="kanaD3-Chan"></a> &nbsp;<a href="https://github.com/keyao1" title="keyao1"><img src="https://github.com/keyao1.png?size=160" width="88" height="88" alt="keyao1"></a> &nbsp;<a href="https://github.com/ksjq" title="ksjq"><img src="https://github.com/ksjq.png?size=160" width="88" height="88" alt="ksjq"></a> &nbsp;<a href="https://github.com/MaoNing1123" title="MaoNing1123"><img src="https://github.com/MaoNing1123.png?size=160" width="88" height="88" alt="MaoNing1123"></a> &nbsp;<a href="https://github.com/miku06w" title="miku06w"><img src="https://github.com/miku06w.png?size=160" width="88" height="88" alt="miku06w"></a> &nbsp;<a href="https://github.com/Rey-oii1224" title="Rey-oii1224"><img src="https://github.com/Rey-oii1224.png?size=160" width="88" height="88" alt="Rey-oii1224"></a> &nbsp;<a href="https://github.com/shuang-du" title="shuang-du"><img src="https://github.com/shuang-du.png?size=160" width="88" height="88" alt="shuang-du"></a> &nbsp;<a href="https://github.com/taodongyu" title="taodongyu"><img src="https://github.com/taodongyu.png?size=160" width="88" height="88" alt="taodongyu"></a> &nbsp;<a href="https://github.com/wave-sky71" title="wave-sky71"><img src="https://github.com/wave-sky71.png?size=160" width="88" height="88" alt="wave-sky71"></a>
+
+</div>
+
+<p align="center"><sub><a href="https://github.com/1uoshu">1uoshu</a> · <a href="https://github.com/732521151">732521151</a> · <a href="https://github.com/badDing137891">badDing137891</a> · <a href="https://github.com/better-learn-2026">better-learn-2026</a> · <a href="https://github.com/eleven97592">eleven97592</a> · <a href="https://github.com/kanaD3-Chan">kanaD3-Chan</a> · <a href="https://github.com/keyao1">keyao1</a> · <a href="https://github.com/ksjq">ksjq</a> · <a href="https://github.com/MaoNing1123">MaoNing1123</a> · <a href="https://github.com/miku06w">miku06w</a> · <a href="https://github.com/Rey-oii1224">Rey-oii1224</a> · <a href="https://github.com/shuang-du">shuang-du</a> · <a href="https://github.com/taodongyu">taodongyu</a> · <a href="https://github.com/wave-sky71">wave-sky71</a></sub></p>
+
+<p align="center"><sub>成员博客：<a href="https://github.com/kanaD3-Chan">kanaD3-Chan</a> → <a href="https://kanade-chan.top/">kanade-chan.top</a> &nbsp;·&nbsp; <a href="https://github.com/1uoshu">1uoshu</a> → <a href="https://1uoshu.github.io/">1uoshu.github.io</a></sub></p>
 
 <!--
 维护者备注（渲染时不可见）：
 - Members 区列出组织当前全部成员（https://github.com/orgs/PDSU-SLsec/people），只写 GitHub ID，不写真实姓名、年级或研究方向。
-- 头像使用 GitHub 公开头像地址 https://github.com/<ID>.png?size=160；博客链接以 https://slsec.top/friends/ 为准，仅给确有公开博客的成员标注。
-- 成员变动时请同步更新本表（按 GitHub ID 字母序、每行两位排列）。
+- 头像使用 GitHub 公开头像地址 https://github.com/<ID>.png?size=160（88px，居中自动换行）；头像墙、下方 ID 索引与博客行请保持同一顺序（按 GitHub ID 字母序）。
+- 博客链接以 https://slsec.top/friends/ 为准，仅给确有公开博客的成员标注。
+- 成员变动时请同步更新头像墙、ID 索引与博客行。
 - 头图由 profile/assets/source/build-masthead.mjs 生成；修改文案或配色后运行
   `node profile/assets/source/build-masthead.mjs` 重新生成两张 SVG。
 -->
