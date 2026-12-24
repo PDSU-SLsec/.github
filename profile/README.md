@@ -100,12 +100,14 @@ SLsec 的积累来自每一届成员的记录与分享。我们鼓励每位成�
 
 <p align="center"><sub>成员博客：<a href="https://github.com/kanaD3-Chan">kanaD3-Chan</a> → <a href="https://kanade-chan.top/">kanade-chan.top</a> &nbsp;·&nbsp; <a href="https://github.com/1uoshu">1uoshu</a> → <a href="https://1uoshu.github.io/">1uoshu.github.io</a></sub></p>
 
+<p align="center"><sub>友链：<a href="https://github.com/zep4yrs">zep4yrs</a> → <a href="https://work.feng-qiao.top/">work.feng-qiao.top</a></sub></p>
+
 <!--
 维护者备注（渲染时不可见）：
 - Members 区列出组织当前全部成员（https://github.com/orgs/PDSU-SLsec/people），只写 GitHub ID，不写真实姓名、年级或研究方向。
-- 头像使用 GitHub 公开头像地址 https://github.com/<ID>.png?size=160（88px，居中自动换行）；头像墙、下方 ID 索引与博客行请保持同一顺序（按 GitHub ID 字母序）。
-- 博客链接以 https://slsec.top/friends/ 为准，仅给确有公开博客的成员标注。
-- 成员变动时请同步更新头像墙、ID 索引与博客行。
+- 头像使用 GitHub 公开头像地址 https://github.com/<ID>.png?size=160（88px，居中自动换行）；头像墙、下方 ID 索引与成员博客行请保持同一顺序（按 GitHub ID 字母序）。
+- 博客链接以 https://slsec.top/friends/ 为准，仅给确有公开博客的成员标注；非组织成员但出现在 friends 页的博客作者列为友链，不计入头像墙与 ID 索引（当前：zep4yrs → work.feng-qiao.top）。
+- 成员变动时请同步更新头像墙、ID 索引、成员博客与友链行。
 - 头图由 profile/assets/source/build-masthead.mjs 生成；修改文案或配色后运行
   `node profile/assets/source/build-masthead.mjs` 重新生成两张 SVG。
 -->
