@@ -88,18 +88,18 @@ SLsec 的积累来自每一届成员的记录与分享。我们鼓励每位成�
 
 ### 成员博客索引
 
-> **Index reserved · 索引预留**
->
-> 本区块用于收录 SLsec 成员的个人技术博客，仅列入经成员本人确认公开的站点，不预填任何姓名或链接；索引将随成员授权陆续补充。
->
-> 当前入口：[成员博客 · 友链](https://slsec.top/friends/)（由实验室站点维护）。
+以下为实验室成员公开的个人技术博客，与[成员博客 · 友链](https://slsec.top/friends/)保持同步；索引只列 GitHub ID 与博客地址。
+
+| 成员 ID | 博客 |
+| :--- | :--- |
+| [kanaD3-Chan](https://github.com/kanaD3-Chan) | [kanade-chan.top](https://kanade-chan.top/) |
+| [1uoshu](https://github.com/1uoshu) | [1uoshu.github.io](https://1uoshu.github.io/) |
+| [zep4yrs](https://github.com/zep4yrs) | [work.feng-qiao.top](https://work.feng-qiao.top/) |
 
 <!--
 维护者备注（渲染时不可见）：
-- 收录成员博客前，请取得成员本人确认；确认后可用下表替换上方引用块中的预留说明，并同步维护实验室站点的友链页面。
-  | 成员 | 研究方向 | 博客 |
-  | --- | --- | --- |
-  | 显示名 | 方向 | https://... |
+- 成员博客索引以 https://slsec.top/friends/ 为准，只列 GitHub ID 与博客地址，不写真实姓名、年级或研究方向。
+- 新增或移除条目时，请先取得成员本人确认，并同步更新实验室站点的友链页面。
 - 头图由 profile/assets/source/build-masthead.mjs 生成；修改文案或配色后运行
   `node profile/assets/source/build-masthead.mjs` 重新生成两张 SVG。
 -->
